@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 打包产物与中间文件
+build/
+dist/
+*.spec.bak
+
+# 可执行文件（体积大、二进制 diff 无意义）
+*.exe
+
+# 本地配置与缓存（含个人信息，勿入库）
+*.json.tmp
+.holiday_countdown*.json
+.holiday_countdown_weather*.json
+
+# 用户原始文档与临时文件
+*.miora
+_*
